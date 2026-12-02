@@ -5,9 +5,13 @@ tags:
   - WeChat-Official-Account
 created: 2025-10-31 16:46
 date: 2026-03-16
-lastmod: 2026-03-16 17:31
+lastmod: 2026-10-27 14:16
 ---
 
+- 2026-10-25 [一个敏感话题](https://mp.weixin.qq.com/s/LH35CJNVd1_6j62YTcEDIg)
+- 2026-10-22 [美国老百姓财富大赏](https://mp.weixin.qq.com/s/gt8hFl0hP3W6OCdDgWFNuA)
+- 2026-10-21 [到底怎么跨学科啊？](https://mp.weixin.qq.com/s/QyqKQSxit4YjddaPjGkxMw)
+- 2026-10-20 [怎么把 AI 用出新高度](https://mp.weixin.qq.com/s/z7maKGo3zajQROnZfxBEtA)
 - 2026-03-16 [最良心的，也撑不住了](https://mp.weixin.qq.com/s/fYPOVPCj9u1tqv6e5ttE3A) （保险，可以不看）
 - 2026-03-16 [3个时间，请注意](https://mp.weixin.qq.com/s/Ydg9901apz_rVcO6i52ofg) （阶段性最新的保险介绍，以时间为准）
 - ➡2026-03-09 [富哥富姐们，麻烦进来一下](https://mp.weixin.qq.com/s/hnL5icEr7yYJIWX6JXCr0Q)

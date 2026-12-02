@@ -5,7 +5,7 @@ tags:
   - quartz
 created: 2025-12-08 21:39
 date: 2026-01-02
-lastmod: 2026-06-14 17:58
+lastmod: 2026-10-30 12:03
 ---
 
 
@@ -280,7 +280,7 @@ npx quartz build --serve
 
 #### 设置环境保护规则（Environment Protection Rules）
 
-在仓库中依次点击：**Settings** > **Environments** > **GitHub Pages**，在 **Deployment branches**（部署分支）部分，点击 **Add deployment branch rule**，在输入框填入 **​`v5`​** 并添加。
+在仓库中依次点击：**Settings** > **Environments** > **GitHub Pages**，在 **Deployment branches**（部署分支）部分，点击 **Add deployment branch rule**，在输入框填入 **`v5`** 并添加。
 
 #### 推送
 
@@ -307,7 +307,7 @@ npx quartz sync
 
 #### 拉取最新代码
 
-打开 **GitHub Desktop** > **Fetch origin** > **切换分支**（确保当前的分支切换到了 **​`v5`​**），检查一下文件是否顺利拉取。
+打开 **GitHub Desktop** > **Fetch origin** > **切换分支**（确保当前的分支切换到了 **`v5`**），检查一下文件是否顺利拉取。
 
 #### 检查 **Node.js** 版本
 
