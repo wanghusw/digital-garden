@@ -27,29 +27,30 @@ article li {
   text-justify: inter-ideograph;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: var(--headerFont);
-  color: var(--dark);
-}
+// 加 body 前缀提升特异性（0,0,2），压过上游 Fonts 插件注入的
+// `h1,h2,h3,h4,h5,h6{font-family:Schibsted Grotesk}`（0,0,1）
+body {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--headerFont);
+    color: var(--dark);
+  }
 
-h1 {
-  font-weight: 700;
-}
+  h1,
+  h2 {
+    font-weight: 700;
+  }
 
-h2 {
-  font-weight: 650;
-}
-
-h3,
-h4,
-h5,
-h6 {
-  font-weight: 600;
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 400;
+  }
 }
 
 article blockquote {
