@@ -225,7 +225,7 @@ plugins:
     enabled: true
     options:
       limit: 3
-      showTags: true
+      showTags: false
       linkToMore: posts/
       hideTagPages: true
       hideFolderPages: true
