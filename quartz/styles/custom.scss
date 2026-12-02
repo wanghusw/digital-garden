@@ -79,7 +79,9 @@ article blockquote {
 
     li {
       margin: 0;
-      padding: 0.1rem 0;
+      // 只设上下 padding，左右留给上游 `.depth-N` 的 padding-left 缩进规则
+      padding-top: 0.1rem;
+      padding-bottom: 0.1rem;
 
       > a {
         display: block;
